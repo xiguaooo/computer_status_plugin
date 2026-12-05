@@ -1,0 +1,5 @@
+[plugin]
+enabled = true
+
+[settings]
+default_status_type = "all"

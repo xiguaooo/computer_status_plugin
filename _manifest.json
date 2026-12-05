@@ -1,0 +1,33 @@
+{
+  "manifest_version": 1,
+  "name": "电脑状态插件 (ComputerStatusPlugin)",
+  "version": "1.0.0",
+  "description": "获取电脑系统状态信息，包括CPU、内存、磁盘、网络等实时信息",
+  "author": {
+    "name": "Custom",
+    "url": ""
+  },
+  "license": "MIT",
+  "host_application": {
+    "min_version": "0.10.2",
+    "max_version": "0.12.2"
+  },
+  "homepage_url": "",
+  "repository_url": "",
+  "keywords": [
+    "computer status",
+    "system info",
+    "电脑状态",
+    "系统信息"
+  ],
+  "categories": [
+    "Utility Tools",
+    "System Monitor"
+  ],
+  "default_locale": "zh-CN",
+  "locales_path": "_locales",
+  "plugin_info": {
+    "is_built_in": false
+  },
+  "id": "computer_status_plugin"
+}
